@@ -1,4 +1,4 @@
-This tutorial assumes a basic understand of what Java is: if you don't know nothing about Java, feel free to ask or search online for tutorials.
+This tutorial assumes a basic understanding of what Java is: if you don't know nothing about Java, feel free to ask or search online for tutorials.
 
 ## 1. Java Version ##
 
@@ -6,20 +6,20 @@ MarteEngine require Java **6** (Java Developer Kit when you develop, Java Runtim
 
 If you have already installed Java, check your installed version and write into your command line **java -version**
 
-## IDE ##
+## 2. IDE ##
 
 MarteEngine is developed with [[Eclipse|http://eclipse.org]] (Helios version) but you can use it with your favourite Integrated Developement Enviroment.
 
-## Setup your first project ##
+## 3. Setup your first project ##
 
-### Fast Way ###
+### 3.1 Fast Way ###
 
 1. download [[Marte Engine Template Project|http://jpacman.googlecode.com/files/MarteEngineTemplateProject-0.2.zip]]
 2. unzip it
 3. import/copy into your Eclipse workspace
 4. run test/HelloWorldTest
 
-### Complete way ###
+### 3.2 Complete way ###
 
 1. download last version of [[MarteEngine here|http://jpacman.googlecode.com/files/marteEngine.jar]]
 2. open Eclipse and create a new Java project and name it Test
