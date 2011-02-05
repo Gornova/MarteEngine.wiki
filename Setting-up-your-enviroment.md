@@ -12,19 +12,19 @@ MarteEngine is developed with [[Eclipse|http://eclipse.org]] (Helios version) bu
 
 ### Fast Way ###
 
-1) download [[Marte Engine Template Project||http://jpacman.googlecode.com/files/MarteEngineTemplateProject-0.2.zip]]
-2) unzip it
-3) import/copy into your Eclipse workspace
-4) run test/HelloWorldTest
+1. download [[Marte Engine Template Project||http://jpacman.googlecode.com/files/MarteEngineTemplateProject-0.2.zip]]
+2. unzip it
+3. import/copy into your Eclipse workspace
+4. run test/HelloWorldTest
 
 ### Complete way ###
 
-1) download last version of [[MarteEngine here|http://jpacman.googlecode.com/files/marteEngine.jar]]
-2) open Eclipse and create a new Java project and name it Test
-3) create lib directory into Test project and copy MarteEngine jar
-4) download [[Slick full distribution|http://slick.cokeandcode.com/]]
-5) copy from Slick full distribution slick.jar, lwjgl.jar into your Test project lib directory
-6) copy native files for lwjgl that match your system (windows, linux or mac) and unzip into a lib/native directory of your Test Project
-7) right click->Properties from Eclipse on lwjgl, select Native Library: use Workspace location and select lib/native
+1. download last version of [[MarteEngine here|http://jpacman.googlecode.com/files/marteEngine.jar]]
+2. open Eclipse and create a new Java project and name it Test
+3. create lib directory into Test project and copy MarteEngine jar
+4. download [[Slick full distribution|http://slick.cokeandcode.com/]]
+5. copy from Slick full distribution slick.jar, lwjgl.jar into your Test project lib directory
+6. copy native files for lwjgl that match your system (windows, linux or mac) and unzip into a lib/native directory of your Test Project
+7. right click->Properties from Eclipse on lwjgl, select Native Library: use Workspace location and select lib/native
 
 Now your system is ready to develop with MarteEngine, go to [[Hello World tutorial|https://github.com/Gornova/MarteEngine/wiki/Hello-World]]
