@@ -1,14 +1,17 @@
 This tutorial assumes a basic understanding of what Java is: if you don't know nothing about Java, feel free to ask or search online for tutorials.
 
+
 ## 1. Java Version ##
 
 MarteEngine require Java **6** (Java Developer Kit when you develop, Java Runtime Engine when you run), you can download from [[java web page|http://www.java.com/]]
 
 If you have already installed Java, check your installed version and write into your command line **java -version**
 
+
 ## 2. IDE ##
 
 MarteEngine is developed with [[Eclipse|http://eclipse.org]] (Helios version) but you can use it with your favourite Integrated Developement Enviroment.
+
 
 ## 3. Setup your first project ##
 
