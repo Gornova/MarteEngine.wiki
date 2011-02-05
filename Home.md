@@ -8,8 +8,17 @@ Authors are Alberto "Gornova" Martinelli, [[http://randomtower.blogspot.com]] an
 
 ##**Features**
 - **entity based framework**: everything in your game is an Entity, many things are already coded, not reinventing the wheel anymore!
-- **manipulate your entities**: rotate, scale, animate (using tweens),
-- **examples**: pong, tank game, platform..
+  - basic physics
+  - collision detection
+  - a standard way to organize your project
+- **manipulate your entities**: rotate, scale, animate using tweens,
+- **examples! Ready to play and easy to learn!** (click to play!): 
+  - [[Star Cleaner|http://www.rightanglegames.com/starcleaner/index.html]] (from [[RightAngleGames|http://www.rightanglegames.com]] )
+  - [[Hello World|http://jpacman.googlecode.com/files/HelloWorld.jnlp]]
+  - [[Platformer|http://jpacman.googlecode.com/files/PlatformerTest.jnlp]]
+  - [[Pong|http://jpacman.googlecode.com/files/PongTest.jnlp]]
+  - [[Tank|http://jpacman.googlecode.com/files/TankTest.jnlp]]
+  - [[Tween|http://jpacman.googlecode.com/files/TweenTest.jnlp]]
 - **distribuite your game**: window's exe, webstart, applet all done using ready-to-run [[ant|http://ant.apache.org]] task, fast and easy
 - **based on proven libraries**: [[Slick|http://slick.cokeandcode.com/]] and [[Lwjgl|http://www.lwjgl.org/]]
 
