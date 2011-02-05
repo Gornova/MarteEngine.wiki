@@ -6,7 +6,7 @@ MarteEngine require Java **6** (Java Developer Kit when you develop, Java Runtim
 
 ## IDE ##
 
-MarteEngine is developed with [[Eclipse||http://eclipse.org]] (Helios version) but you can use it with your favourite Integrated Developement Enviroment.
+MarteEngine is developed with [[Eclipse|http://eclipse.org]] (Helios version) but you can use it with your favourite Integrated Developement Enviroment.
 
 ## Setup your first project ##
 
