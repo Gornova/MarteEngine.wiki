@@ -78,4 +78,4 @@ public class HelloWorld extends World {
 
 You can notice that class extends World (we call states of your game World because of that!) and another overrided method, render. Using render MarteEngine draw something on screen, in our case, the string Hello World at position x=300 and y=200.
 
-Simple and fun :D
+To see example running, just run Main class!
