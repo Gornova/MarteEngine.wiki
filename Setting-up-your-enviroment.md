@@ -1,8 +1,10 @@
 This tutorial assumes a basic understand of what Java is: if you don't know nothing about Java, feel free to ask or search online for tutorials.
 
-## Java Version ##
+## 1. Java Version ##
 
 MarteEngine require Java **6** (Java Developer Kit when you develop, Java Runtime Engine when you run), you can download from [[java web page|http://www.java.com/]]
+
+If you have already installed Java, check your installed version and write into your command line **java -version**
 
 ## IDE ##
 
