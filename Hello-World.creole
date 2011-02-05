@@ -4,10 +4,19 @@ Hello World example take care to write a single (and boring) string on screen "H
 
 **Main class**
 
-In our case Main class is class that launch application. Image that every game in MarteEngine have different states: loading resources, introduction, game, pause, etc..
+In our case Main class is class that launch application. Image that every game in MarteEngine have different worlds: loading resources, introduction, game, pause, etc..
 Now what do you need is a central class that initiate all the work!
 
 {{{
+
+import org.newdawn.slick.AppGameContainer;
+import org.newdawn.slick.GameContainer;
+import org.newdawn.slick.SlickException;
+import org.newdawn.slick.state.StateBasedGame;
+
+/**
+ * Launch Hello World exampl
+**/
 HelloWorldTest class that extends StateBasedGame {
 
 	public HelloWorldTest(String title) {
@@ -16,8 +25,8 @@ HelloWorldTest class that extends StateBasedGame {
 
 	@Override
 	public void initStatesList(GameContainer container) throws SlickException {
+                // add HelloWorld to current game with id 1
 		addState(new HelloWorld(1, container));
-		
 	}
 	
 	public static void main(String[] argv) {
@@ -34,3 +43,39 @@ HelloWorldTest class that extends StateBasedGame {
 
 }
 }}}
+
+You can notice the main method that Java calls when game will start and an overrided method: **initStatesList**. In this particular method MarteEngine will initialize all states/worlds of your game. In this case there is only one state HelloWorld.
+
+** Hello World **
+
+You can see HelloWorld source code here:
+
+{{{
+package test;
+
+import org.newdawn.slick.GameContainer;
+import org.newdawn.slick.Graphics;
+import org.newdawn.slick.SlickException;
+import org.newdawn.slick.state.StateBasedGame;
+
+import it.randomtower.engine.World;
+
+public class HelloWorld extends World {
+
+	public HelloWorld(int id, GameContainer container) {
+		super(id, container);
+	}
+	
+	@Override
+	public void render(GameContainer container, StateBasedGame stateBasedGame, Graphics g)
+			throws SlickException {
+		super.render(container,stateBasedGame,g);
+		g.drawString("Hello World", 300, 200);
+	}
+
+}
+}}}
+
+You can notice that class extends World (we call states of your game World because of that!) and another overrided method, render. Using render MarteEngine draw something on screen, in our case, the string Hello World at position x=300 and y=200.
+
+Simple and fun :D
