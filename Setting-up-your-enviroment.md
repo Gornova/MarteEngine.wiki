@@ -12,7 +12,7 @@ MarteEngine is developed with [[Eclipse|http://eclipse.org]] (Helios version) bu
 
 ### Fast Way ###
 
-1. download [[Marte Engine Template Project||http://jpacman.googlecode.com/files/MarteEngineTemplateProject-0.2.zip]]
+1. download [[Marte Engine Template Project|http://jpacman.googlecode.com/files/MarteEngineTemplateProject-0.2.zip]]
 2. unzip it
 3. import/copy into your Eclipse workspace
 4. run test/HelloWorldTest
