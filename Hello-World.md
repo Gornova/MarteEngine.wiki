@@ -3,6 +3,7 @@ Hello World is first program that anyone must develop to understand a new langua
 Hello World example take care to write a single (and boring) string on screen "Hello World", but also explain some core concepts of MarteEngine.
 Now let's write some code:
 
+'
 package test;
 
 import org.newdawn.slick.AppGameContainer;
