@@ -106,3 +106,4 @@ public class Player extends Entity {
 }
 }}}
 
+Now you are ready to follow [[Basic collision]] tutorial !
