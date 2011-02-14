@@ -47,6 +47,79 @@ public class Wall extends Entity {
 
 What does it means this lines of code?
 For every entity you can to check interaction, you need to declare two things:
-1) **hitbox**: hitbox declares borders of entity. When MarteEngine check for collisions, ask to every entity if borders touches,
-2) **type**: to speed up collision and check collision against of groups of entities, you can define type of an Entity. Every entity can have many types. In example, Player have type "PLAYER" and Wall have basic type "SOLID"
 
+# **hitbox**: hitbox declares borders of entity. When MarteEngine check for collisions, ask to every entity if borders touches,
+# **type**: to speed up collision and check collision against of groups of entities, you can define type of an Entity. Every entity can have many types. In example, Player have type "PLAYER" and Wall have basic type "SOLID"
+
+With this two basic concepts you can do anything you want.. using collision check method, for example before player update his/her position, it's possibile to check if collide with other entities with type "SOLID":
+
+{{{
+public class Player extends Entity {
+
+	/**
+	 * @param x
+	 *            , x coordinate on screen where Player starts
+	 * @param y
+	 *            , y coordinate on screen where Player starts
+	 */
+	public Player(float x, float y) {
+		super(x, y);
+		// load Image from disk and associate it as player image
+		Image img = ResourceManager.getImage("player");
+		setGraphic(img);
+
+		// define basic collision info
+		// hitbox is a rectangle around entity, in this case is exactly like
+		// player image
+		setHitBox(0, 0, img.getWidth(), img.getHeight());
+		// declare type of this entity
+		addType("PLAYER");
+	}
+
+	@Override
+	public void update(GameContainer container, int delta)
+			throws SlickException {
+		super.update(container, delta);
+
+		// check if a key is down
+		if (check("RIGHT")) {
+			// do anything you like, for example:
+			if (collide(SOLID, x, x + 10)!=null) {
+				x = x + 10;
+			}
+		}
+	}
+
+}
+}}}
+
+In update method, before Player moves (after hit right arrow by human player), it's possible to check if Player collide with other Entity of type SOLID (in our example, a WALL). If is not this case, Player can move!
+
+You have an utility method ("callback") to handle collision from Wall point of view:
+
+{{{
+public class Wall extends Entity {
+
+	public Wall(float x, float y) {
+		super(x, y);
+		
+		// load Image from disk and associate it as player image
+		Image img = ResourceManager.getImage("wall");
+		setGraphic(img);
+		
+		// define basic collision info
+		// hitbox is a rectangle around entity, in this case is exactly like player image
+		setHitBox(0, 0, img.getWidth(), img.getHeight());
+		// declare type of this entity
+		addType(SOLID);		
+	}
+
+	@Override
+	public void collisionResponse(Entity other) {
+		// called when collide with another entity
+	}
+	
+}
+}}}
+
+When Player collide with a Wall, wall can perform some code overriding collisionReponse method from Entity base class!
