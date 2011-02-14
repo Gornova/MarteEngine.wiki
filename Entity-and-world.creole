@@ -175,4 +175,31 @@ public class Player extends Entity {
 }}}
 
 Simple enough or not?
-You must initialize ResourceManager when your game starts
+You must initialize ResourceManager when your game starts using:
+
+{{{
+ResourceManager.loadResources("data/resources.xml");
+}}}
+
+And your resource.xml look like:
+
+{{{
+<?xml version="1.0" encoding="UTF-8"?>
+<resources>
+	<!-- basedir -->
+	<basedir path="data" />
+	<!-- sounds -->
+	<!-- songs -->
+	<!-- images -->
+	<image key="player" file="player.png" />
+	<!-- sheets -->
+	<!-- fonts -->
+</resources>
+}}}
+
+Sintax is (hopefully) clear! In resource.xml you define an image with key "player" where image is "player.png", so you can report it later using "player" keyword.
+
+----
+
+In test package you can find some example how to use this concepts to make great games!
+
