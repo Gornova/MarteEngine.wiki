@@ -82,3 +82,97 @@ You can override init method of World to load Entity into World:
 		add(player);
 	}
 }}}
+
+**Render and update**
+
+Another key point to understand is that both Entity and World could update game logic and render something on screen.
+To do this, both your class extends Entity or World can override two methods: render and update:
+
+{{{
+public class Player extends Entity {
+
+	/**
+	 * @param x, x coordinate on screen where Player starts
+	 * @param y, y coordinate on screen where Player starts
+	 */
+	public Player(float x, float y) {
+		super(x, y);
+		// load Image from disk and associate it as player image
+		setGraphic(new Image("data/image/player.png"));
+	}
+	
+	@Override
+	public void update(GameContainer container, int delta)
+			throws SlickException {
+		super.update(container, delta);
+	}
+	
+	@Override
+	public void render(GameContainer container, Graphics g)
+			throws SlickException {
+		super.render(container, g);
+	}
+	
+}
+}}}
+
+{{{
+public class Level extends World {
+
+	/**
+	 * @param id, unique identifier for World
+	 * @param container, container for World
+	 */
+	public Level(int id, GameContainer container) {
+		super(id, container);
+	}
+
+	
+	@Override
+	public void init(GameContainer container, StateBasedGame game)
+			throws SlickException {
+		super.init(container, game);
+		
+		Player player = new Player(100,100);
+		add(player);
+	}
+	
+	@Override
+	public void update(GameContainer container, StateBasedGame game, int delta)
+			throws SlickException {
+		super.update(container, game, delta);
+	}
+	
+	@Override
+	public void render(GameContainer container, StateBasedGame game, Graphics g)
+			throws SlickException {
+		super.render(container, game, g);
+	}
+	
+}
+}}}
+
+What does it mean in concrete? Means that you can render entities in way **YOU ** like (or again, let MarteEngine help you) or update game logic for particular entities (like player controlled one) in **YOUR** way!
+Feel free to experiment and read MarteEngine code to understand how MarteEngine can help you!
+
+**ResourceManager**
+
+ResourceManager is an utility class: you can use it or not: it just store references to all our media files (spritesheets, images, sounds, font, constants) in a resource.xml file. You can write it outside of yours java classes to configure your game like you want! In your classes, you can use your media files just reference it using costants! For example let's write again Player class:
+
+{{{
+public class Player extends Entity {
+
+	/**
+	 * @param x, x coordinate on screen where Player starts
+	 * @param y, y coordinate on screen where Player starts
+	 */
+	public Player(float x, float y) {
+		super(x, y);
+		// load Image using resource.xml file using costant name
+		Image img = ResourceManager.getImage("player");
+		setGraphic(img);
+	}
+}}}
+
+Simple enough or not?
+You must initialize ResourceManager when your game starts
