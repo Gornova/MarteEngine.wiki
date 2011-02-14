@@ -26,4 +26,42 @@ public class Player extends Entity {
 }
 }}}
 
-As you can see is easy: just write command name (for example here "**RIGHT**") and associate it with a Key. Thanks to slick library you can access to every key on your keyboard (for example here **Input.KEY_RIGHT**)
+As you can see is easy: just write command name (for example here "**RIGHT**") and associate it with a Key. Thanks to slick library you can access to every key on your keyboard (for example here **Input.KEY_RIGHT**).
+
+However, define a command is not enough: what do you need is to handle it when player press a key. You can do it ovveride update method of an Entity:
+
+{{{
+public class Player extends Entity {
+
+	/**
+	 * @param x, x coordinate on screen where Player starts
+	 * @param y, y coordinate on screen where Player starts
+	 */
+	public Player(float x, float y) {
+		super(x, y);
+		// load Image from disk and associate it as player image
+		Image img = ResourceManager.getImage("player");
+		setGraphic(img);
+		
+		// define a command to handle input
+		define("RIGHT", Input.KEY_RIGHT);
+	}
+	
+	@Override
+	public void update(GameContainer container, int delta)
+			throws SlickException {
+		super.update(container, delta);
+		
+		// check if a key is down 
+		if(check("RIGHT")){
+			// do anything you like, for example:
+			x = x+10;
+		}
+	}
+}
+}}}
+
+In code above, you can see how simple is check if a command **you** named can be checked: you don't worry anymore about what key is, focus is on action. In this example you move player 10 unit to the right!
+
+Obviously you can define every command you like and handle it how do you prefer!
+
