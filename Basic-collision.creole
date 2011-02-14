@@ -123,3 +123,5 @@ public class Wall extends Entity {
 }}}
 
 When Player collide with a Wall, wall can perform some code overriding collisionReponse method from Entity base class!
+
+Now you are ready for [[Animate sprite]] tutorial!
