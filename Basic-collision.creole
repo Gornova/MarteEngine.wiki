@@ -1,0 +1,52 @@
+After [[Keyboard and mouse input]] tutorial, it's time to let two entity interact each other.
+
+You have some basic stuff on screen, player can move it.. but what happening when two entity touch each other? This is called collision and thanks to MarteEngine is more easy than you can imagine.
+Now create two Entity: Player and Wall
+
+{{{
+public class Player extends Entity {
+
+	/**
+	 * @param x, x coordinate on screen where Player starts
+	 * @param y, y coordinate on screen where Player starts
+	 */
+	public Player(float x, float y) {
+		super(x, y);
+		// load Image from disk and associate it as player image
+		Image img = ResourceManager.getImage("player");
+		setGraphic(img);
+		
+		// define basic collision info
+		// hitbox is a rectangle around entity, in this case is exactly like player image
+		setHitBox(0, 0, img.getWidth(), img.getHeight());
+		// declare type of this entity
+		addType("PLAYER");
+	}
+	
+}
+}}}
+
+{{{
+public class Wall extends Entity {
+
+	public Wall(float x, float y) {
+		super(x, y);
+		
+		// load Image from disk and associate it as player image
+		Image img = ResourceManager.getImage("wall");
+		setGraphic(img);
+		
+		// define basic collision info
+		// hitbox is a rectangle around entity, in this case is exactly like player image
+		setHitBox(0, 0, img.getWidth(), img.getHeight());
+		// declare type of this entity
+		addType(SOLID);		
+	}
+}
+}}}
+
+What does it means this lines of code?
+For every entity you can to check interaction, you need to declare two things:
+1) **hitbox**: hitbox declares borders of entity. When MarteEngine check for collisions, ask to every entity if borders touches,
+2) **type**: to speed up collision and check collision against of groups of entities, you can define type of an Entity. Every entity can have many types. In example, Player have type "PLAYER" and Wall have basic type "SOLID"
+
