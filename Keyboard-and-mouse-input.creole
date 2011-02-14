@@ -65,3 +65,44 @@ In code above, you can see how simple is check if a command **you** named can be
 
 Obviously you can define every command you like and handle it how do you prefer!
 
+
+**Mouse**
+
+Mouse input follow same concepts already explained: define a command (click with left mouse button) and action!
+
+{{{
+public class Player extends Entity {
+
+	/**
+	 * @param x, x coordinate on screen where Player starts
+	 * @param y, y coordinate on screen where Player starts
+	 */
+	public Player(float x, float y) {
+		super(x, y);
+		// load Image from disk and associate it as player image
+		Image img = ResourceManager.getImage("player");
+		setGraphic(img);
+		
+		// define a command to handle input
+		define("ATTACK", Input.MOUSE_LEFT_BUTTON);
+	}
+	
+	@Override
+	public void update(GameContainer container, int delta)
+			throws SlickException {
+		super.update(container, delta);
+		
+		Input input = container.getInput();
+		
+		// check if a key is down 
+		if(check("ATTACK")){
+			// do anything you like, for example:
+			float mouseX = input.getMouseX();
+			float mouseY = input.getMouseY();
+			System.out.println("Player fire at ("+mouseX+","+mouseY+")");
+		}
+	}
+	
+}
+}}}
+
