@@ -1,0 +1,63 @@
+After [[Basic Collision]] tutorial, it's time to animate some sprite on screen! No more boring and static image!
+
+**Animation**
+
+If  you are interested in making games you already know basic about animation: change different image so fast that human eye recognize it as a fluent movements.
+You can do it in 3 simple point:
+
+# load spritesheet: sprite sheet contains various image (for example hero moving right),
+# setup different animations: let MarteEngine knows about different frame of an animation
+# update animation: update animation according to your game logic
+
+{{{
+public class Player extends Entity {
+
+	/**
+	 * @param x
+	 *            , x coordinate on screen where Player starts
+	 * @param y
+	 *            , y coordinate on screen where Player starts
+	 */
+	public Player(float x, float y) {
+		super(x, y);
+		// load spriteSheet
+		SpriteSheet playerSheet = ResourceManager.getSpriteSheet("player");
+
+		setupAnimations(playerSheet);
+
+	}
+
+	public void setupAnimations(SpriteSheet playerSheet) {
+		setGraphic(playerSheet);
+		duration = 150;
+		addAnimation("STAND_DOWN", false, 0, 0);
+		addAnimation(ME.WALK_RIGHT, true, 2, 0, 1, 2, 3, 4, 5);
+	}
+	
+	@Override
+	public void render(GameContainer container, Graphics g)
+			throws SlickException {
+		super.render(container, g);
+	}
+	
+	@Override
+	public void update(GameContainer container, int delta)
+			throws SlickException {
+		super.update(container, delta);
+		
+		if (check(ME.WALK_RIGHT)) {
+			currentAnim = ME.WALK_RIGHT;
+			if (collide(SOLID, x + 10, y) == null) {
+				x = x+ 10;
+			}
+		}
+	}
+
+}
+}}}
+
+First this example load spritesheet using ResourceManager!
+As you can see there is a private method (make just for easy of explanation) "setupAnimations". This method setup different animations according to animation logic.
+Last step is when player press right arrow, update current animation to WALK_RIGHT ones.. next render of this Entity, super.render is called and this cause animation to be updated, following duration you have setup in "setupAnimations".
+
+You can see a better example into MoveAvatarTest.java
