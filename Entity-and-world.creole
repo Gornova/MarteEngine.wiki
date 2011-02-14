@@ -16,13 +16,66 @@ If you create a new Java class and make it extends Entity, you have do to only o
 {{{
 public class Player extends Entity {
 
-  public Player(float x, float y){
-    super(x,y);
-  }
+	/**
+	 * @param x, x coordinate on screen where Player starts
+	 * @param y, y coordinate on screen where Player starts
+	 */
+	public Player(float x, float y) {
+		super(x, y);
+		// TODO Auto-generated constructor stub
+	}
+}
+}}}
 
+Another example is associate an Image to player Entity so you can see something on screen on desired coordinates:
+
+{{{
+public class Player extends Entity {
+
+	/**
+	 * @param x, x coordinate on screen where Player starts
+	 * @param y, y coordinate on screen where Player starts
+	 */
+	public Player(float x, float y) {
+		super(x, y);
+		// load Image from disk and associate it as player image
+		setGraphic(new Image("data/image/player.png"));
+	}
+	
 }
 }}}
 
 Done! Entity can offer many useful work done (physics, collision detection and many other things). Tutorials will explain this utility permits you to concentrate do make games not code it!
 
 **World**
+
+World is a container for entities: image it as a level of a videogame. Game starts and hero move around. Hero is an Entity, but many other entities populate game world: World class permits that!
+Again, create a World is simple. Just extends MarteEngine World and build a basic constructor
+
+{{{
+public class Level extends World {
+
+	/**
+	 * @param id, unique identifier for World
+	 * @param container, container for World
+	 */
+	public Level(int id, GameContainer container) {
+		super(id, container);
+		// TODO Auto-generated constructor stub
+	}
+
+}
+}}}
+
+You can override init method of World to load Entity into World:
+
+{{{
+	@Override
+	public void init(GameContainer container, StateBasedGame game)
+			throws SlickException {
+		super.init(container, game);
+		
+		Player player = new Player(100,100);
+		add(player);
+	}
+}}}
