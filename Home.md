@@ -27,7 +27,7 @@ Authors are Alberto "Gornova" Martinelli, [[http://randomtower.blogspot.com]] an
 
 1. [[Setting up your Enviroment]]
 2. [[Hello World]]
-3. Keyboard&Mouse Input
+3. [[Keyboard&Mouse Input]]
 4. Basic collision
 5. Animate sprite
 6. Tweens
