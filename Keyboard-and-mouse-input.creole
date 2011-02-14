@@ -1,0 +1,29 @@
+This tutorial assumes you have completed [[Entity and World ]] tutorial.
+
+For every type of videogame you can create, player can interact with it using keyboard or mouse: this tutorial explain how this is possible!
+
+**Keyboard**
+
+Now player is on screen, but how to move it? MarteEngine let you work your way but have some utility methods to handle it:
+
+{{{
+public class Player extends Entity {
+
+	/**
+	 * @param x, x coordinate on screen where Player starts
+	 * @param y, y coordinate on screen where Player starts
+	 */
+	public Player(float x, float y) {
+		super(x, y);
+		// load Image from disk and associate it as player image
+		Image img = ResourceManager.getImage("player");
+		setGraphic(img);
+		
+		// define a command to handle input
+		define("RIGHT", Input.KEY_RIGHT);
+	}
+	
+}
+}}}
+
+As you can see is easy: just write command name (for example here "**RIGHT**") and associate it with a Key. Thanks to slick library you can access to every key on your keyboard (for example here **Input.KEY_RIGHT**)
