@@ -1,0 +1,1 @@
+After [[Basic Collision]] tutorial, it's time to animate some sprite on screen! No more boring and static image!
