@@ -1,5 +1,6 @@
 After [[Hello World]] Tutorial you are able to put something on screen but there are some concepts that are not (yet) well explained.
 
+
 **Entity**
 
 Entity is everything in your game: hero controlled by player, some information text, enemies.. everything. This choice is made thinking about first main concept of MarteEngine: simplicity.
@@ -11,7 +12,7 @@ public class Player extends Entity {
 }
 }}}
 
-If you create a new Java class and make it extends Entity, you have do to only one thing: define a constructor:
+If you create a new Java class and make it extends Entity, you have do to only one thing: define a constructor for it:
 
 {{{
 public class Player extends Entity {
@@ -26,6 +27,8 @@ public class Player extends Entity {
 	}
 }
 }}}
+
+You can always define a different kind of constructor with many parameters: MarteEngine doesn't force you, just help you!
 
 Another example is associate an Image to player Entity so you can see something on screen on desired coordinates:
 
@@ -45,7 +48,7 @@ public class Player extends Entity {
 }
 }}}
 
-Done! Entity can offer many useful work done (physics, collision detection and many other things). Tutorials will explain this utility permits you to concentrate do make games not code it!
+Done! Entity can offer many useful work done (physics, collision detection and many other things). Tutorials will explain this utility lets you to concentrate do make games not code it!
 
 **World**
 
