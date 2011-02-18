@@ -84,7 +84,7 @@ public class Player extends Entity {
 		// check if a key is down
 		if (check("RIGHT")) {
 			// do anything you like, for example:
-			if (collide(SOLID, x, x + 10)!=null) {
+			if (collide(SOLID, x + 10, y)==null) {
 				x = x + 10;
 			}
 		}
