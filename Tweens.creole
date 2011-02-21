@@ -1,1 +1,12 @@
 If you have completed [[Animate sprite]] tutorial it's time to take a look to Tweens.
+
+**Tweens**
+
+As game developer one of the most common thing is moving stuff around. Usually you can do it changing coordinates of an Entity, but sometimes you have different needs. Image to change player speed following a rule, for example quadratic rule.
+MarteEngine provide developer with few class (and ability to extend this mechanisms) to change position of an Entity: all integrated into Entity itself.
+
+**An Example**
+
+
+
+
