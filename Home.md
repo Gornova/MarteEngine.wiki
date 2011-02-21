@@ -31,5 +31,5 @@ Authors are Alberto "Gornova" Martinelli, [[http://randomtower.blogspot.com]] an
 4. [[Keyboard and Mouse Input]]
 5. [[Basic collision]]
 6. [[Animate sprite]]
-7. Tweens
+7. [[Tweens]]
 8. Rotate and scale
