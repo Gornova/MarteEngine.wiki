@@ -1,1 +1,1 @@
-tweens
+If you have completed [[Animate sprite]] tutorial it's time to take a look to Tweens.
