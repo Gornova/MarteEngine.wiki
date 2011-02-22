@@ -1,10 +1,11 @@
-After [[Hello World]] Tutorial you are able to put something on screen but there are some concepts that are not (yet) well explained.
+After finishing the initial [[Hello World]] tutorial you are able to get some text rendered on screen but there are some more concepts inside Marte that are not (yet) well explained.
 
 
 **Entity**
 
-Entity is everything in your game: hero controlled by player, some information text, enemies.. everything. This choice is made thinking about first main concept of MarteEngine: simplicity.
-Entity class can be extended following basic Java approach:
+An Entity is everything in your game: the hero controlled by the player, some flashing information text, enemies... nearly everything. This choice was made with MarteEngine's main concept in mind: simplicity.
+
+Entity class can (and should) be extended following the basic Java approach:
 
 {{{
 public class Player extends Entity {
@@ -12,7 +13,7 @@ public class Player extends Entity {
 }
 }}}
 
-If you create a new Java class and make it extends Entity, you have do to only one thing: define a constructor for it:
+If you create a new Java class and make it extend Entity, you have do to only one thing: define a constructor for it:
 
 {{{
 public class Player extends Entity {
@@ -28,9 +29,9 @@ public class Player extends Entity {
 }
 }}}
 
-You can always define a different kind of constructor with many parameters: MarteEngine doesn't force you, just help you!
+You can always define a different kind of constructor with additional parameters: MarteEngine doesn't force you, it just helps you!
 
-Another example is associate an Image to player Entity so you can see something on screen on desired coordinates:
+Another example is to associate an Image to your player Entity so you can see something on screen at the desired coordinates:
 
 {{{
 public class Player extends Entity {
@@ -48,12 +49,15 @@ public class Player extends Entity {
 }
 }}}
 
-Done! Entity can offer many useful work done (physics, collision detection and many other things). Tutorials will explain this utility lets you to concentrate do make games not code it!
+Done! Your player image should automatically be rendered on the given coordinates without any complicated coding involved!
+
+Of course MarteEngine's Entities offer much more builtin functionality (physics, collision detection and many other things). The following tutorials will explain these features that help you focus on your games and not on the complicated coding! That's already done for you.
 
 **World**
 
-World is a container for entities: image it as a level of a videogame. Game starts and hero move around. Hero is an Entity, but many other entities populate game world: World class permits that!
-Again, create a World is simple. Just extends MarteEngine World and build a basic constructor
+World is a container for entities: imagine it as a level of a videogame. The game starts and the hero moves around in a level with obstacles, enemies, a sky and so on. The hero is just one Entity but many other entities populate your game world too: the World class permits that!
+
+Again, creating a World is simple. Just extend MarteEngine's World class and build a basic constructor
 
 {{{
 public class Level extends World {
@@ -70,7 +74,7 @@ public class Level extends World {
 }
 }}}
 
-You can override init method of World to load Entity into World:
+You can override the **init** method of World to load one or more entities into your World:
 
 {{{
 	@Override
@@ -86,7 +90,7 @@ You can override init method of World to load Entity into World:
 **Render and update**
 
 Another key point to understand is that both Entity and World could update game logic and render something on screen.
-To do this, both your class extends Entity or World can override two methods: render and update:
+To do this, all of your classes that extend Entity or World can override two methods: **render** and **update**:
 
 {{{
 public class Player extends Entity {
@@ -152,12 +156,12 @@ public class Level extends World {
 }
 }}}
 
-What does it mean in concrete? Means that you can render entities in way **YOU ** like (or again, let MarteEngine help you) or update game logic for particular entities (like player controlled one) in **YOUR** way!
+What does that mean in detail? Basically it means that you can render entities in any way **YOU ** like (or again, let MarteEngine help you) or update game logic for particular entities (like player controlled one) in **YOUR** way!
 Feel free to experiment and read MarteEngine code to understand how MarteEngine can help you!
 
 **ResourceManager**
 
-ResourceManager is an utility class: you can use it or not: it just store references to all our media files (spritesheets, images, sounds, font, constants) in a resource.xml file. You can write it outside of yours java classes to configure your game like you want! In your classes, you can use your media files just reference it using costants! For example let's write again Player class:
+ResourceManager is an utility class: you can use it or not: it just stores references to all of our media files (spritesheets, images, sounds, font, constants) in a resource.xml file. You can write it outside of your Java classes to configure your game the way you want! In your classes, you can use your media files by just referencing them using costants! For example let's write our Player class again using the ResourceManager to load the image:
 
 {{{
 public class Player extends Entity {
@@ -197,9 +201,9 @@ And your resource.xml look like:
 </resources>
 }}}
 
-Sintax is (hopefully) clear! In resource.xml you define an image with key "player" where image is "player.png", so you can report it later using "player" keyword.
+Syntax is (hopefully) clear! In resource.xml you define an image with key "player" where image is "player.png", so you can reference it later in your game using the "player" keyword.
 
 ----
 
-In test package you can find some example how to use this concepts to make great games!
+In the test package you can find some examples how to use this concept to make great games!
 
