@@ -1,13 +1,13 @@
 #MarteEngine
 
-MarteEngine (**ME**) is a Java videogame engine with focus in a simple, clear API for fast game development.
+MarteEngine (**ME**) is a Java videogame engine with it's focus on a simple, clean API for fast game development.
 
 Major inspiration comes from ([[Flashpunk|http://flashpunk.net]]) and ([[Slick forum|http://slick.javaunlimited.net/]]).
 
 Authors are Alberto "Gornova" Martinelli, [[http://randomtower.blogspot.com]] and Thomas "Tommy" Haaks, [[http://www.rightanglegames.com]]
 
 ##**Features**
-- **entity based framework**: everything in your game is an Entity, many things are already coded, not reinventing the wheel anymore!
+- **entity based framework**: everything in your game is an Entity, many things are already coded, no reinventing the wheel anymore!
   - basic physics
   - collision detection
   - a standard way to organize your project
@@ -19,7 +19,7 @@ Authors are Alberto "Gornova" Martinelli, [[http://randomtower.blogspot.com]] an
   - [[Pong|http://jpacman.googlecode.com/files/PongTest.jnlp]]
   - [[Tank|http://jpacman.googlecode.com/files/TankTest.jnlp]]
   - [[Tween|http://jpacman.googlecode.com/files/TweenTest.jnlp]]
-- **distribuite your game**: window's exe, webstart, applet all done using ready-to-run [[ant|http://ant.apache.org]] task, fast and easy
+- **distribuite your game**: windows exe, webstart, applet all done using ready-to-run [[ant|http://ant.apache.org]] tasks, fast and easy
 - **based on proven libraries**: [[Slick|http://slick.cokeandcode.com/]] and [[Lwjgl|http://www.lwjgl.org/]]
 
 
