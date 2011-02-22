@@ -1,11 +1,12 @@
-Hello World is first program that anyone must develop to understand a new language or a new platform: in this tutorial will be explained how to write most simple Hello World Example with MarteEngine.
+Hello World is the first program that anyone must develop to understand a new language or a new platform: in this tutorial it will be explained how to write the most simple Hello World example with MarteEngine.
 
-Hello World example take care to write a single (and boring) string on screen "Hello World", but also explain some core concepts of MarteEngine.
+Our Hello World example shows you how to write a single (and boring) string on screen "Hello World", but it also explains some core concepts of MarteEngine.
 
 **Main class**
 
-In our case Main class is class that launch application. Image that every game in MarteEngine have different worlds: loading resources, introduction, game, pause, etc..
-Now what do you need is a central class that initiate all the work!
+In our case the Main class is the one that launches the application. Imagine that every game in MarteEngine has a number of different worlds: loading resources, title screen, options, introduction, game, pause, etc...
+
+Now what you need is a central class that initiates all of those worlds and starts the work!
 
 {{{
 
@@ -15,9 +16,9 @@ import org.newdawn.slick.SlickException;
 import org.newdawn.slick.state.StateBasedGame;
 
 /**
- * Launch Hello World exampl
+ * Launch Hello World example
 **/
-HelloWorldTest class that extends StateBasedGame {
+public class HelloWorldTest extends StateBasedGame {
 
 	public HelloWorldTest(String title) {
 		super(title);
@@ -44,7 +45,7 @@ HelloWorldTest class that extends StateBasedGame {
 }
 }}}
 
-You can notice the main method that Java calls when game will start and an overrided method: **initStatesList**. In this particular method MarteEngine will initialize all states/worlds of your game. In this case there is only one state HelloWorld.
+You can notice the main method that Java calls when the game will start and another overriden method: **initStatesList**. In this particular method MarteEngine will initialize all states/worlds of your game. In our simple test case there is only one state HelloWorld.
 
 ** Hello World **
 
@@ -76,8 +77,8 @@ public class HelloWorld extends World {
 }
 }}}
 
-You can notice that class extends World (we call states of your game World because of that!) and another overrided method, render. Using render MarteEngine draw something on screen, in our case, the string Hello World at position x=300 and y=200.
+You can see that our HelloWorld class extends World (we call states of your game World because that's basically what they are!) and another overriden method, **render**. Using render MarteEngine draws something on screen, in our case, the string Hello World at position x=300 and y=200.
 
-To see example running, just run Main class!
+To see the example running, just run Main class!
 
-You can continue with [[Entity and World]] tutorial!
+If you feel comfortable with the code you can continue with the [[Entity and World]] tutorial!
