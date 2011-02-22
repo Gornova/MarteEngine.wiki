@@ -207,3 +207,4 @@ Syntax is (hopefully) clear! In resource.xml you define an image with key "playe
 
 In the test package you can find some examples how to use this concept to make great games!
 
+You should now continue with the [[Keyboard and Mouse Input]] tutorial!
