@@ -1,7 +1,8 @@
-After [[Keyboard and mouse input]] tutorial, it's time to let two entity interact each other.
+After finishing the [[Keyboard and mouse input]] tutorial, it's time to let two entities interact with each other.
 
-You have some basic stuff on screen, player can move it.. but what happening when two entity touch each other? This is called collision and thanks to MarteEngine is more easy than you can imagine.
-Now create two Entity: Player and Wall
+You have some basic stuff on screen, you can move your player image.. but what's happening when two entities touch each other? This is called collision and thanks to MarteEngine it is more easy to deal with than you can imagine.
+
+Let's start by creating two Entities: Player and Wall
 
 {{{
 public class Player extends Entity {
@@ -17,7 +18,7 @@ public class Player extends Entity {
 		setGraphic(img);
 		
 		// define basic collision info
-		// hitbox is a rectangle around entity, in this case is exactly like player image
+		// hitbox is a rectangle around entity, in this case it is exactly the size of the player image
 		setHitBox(0, 0, img.getWidth(), img.getHeight());
 		// declare type of this entity
 		addType("PLAYER");
@@ -32,12 +33,12 @@ public class Wall extends Entity {
 	public Wall(float x, float y) {
 		super(x, y);
 		
-		// load Image from disk and associate it as player image
+		// load Image from disk and associate it as wall image
 		Image img = ResourceManager.getImage("wall");
 		setGraphic(img);
 		
 		// define basic collision info
-		// hitbox is a rectangle around entity, in this case is exactly like player image
+		// hitbox is a rectangle around entity, in this case it is exactly the size of the wall image
 		setHitBox(0, 0, img.getWidth(), img.getHeight());
 		// declare type of this entity
 		addType(SOLID);		
@@ -45,13 +46,13 @@ public class Wall extends Entity {
 }
 }}}
 
-What does it means this lines of code?
-For every entity you can to check interaction, you need to declare two things:
+What do the lines of code we added?
+For every entity you want to react on collisions, you need to declare two things:
 
-# **hitbox**: hitbox declares borders of entity. When MarteEngine check for collisions, ask to every entity if borders touches,
-# **type**: to speed up collision and check collision against of groups of entities, you can define type of an Entity. Every entity can have many types. In example, Player have type "PLAYER" and Wall have basic type "SOLID"
+# **hitbox**: the hitbox specifies the borders of an entity. When MarteEngine checks for collisions, it looks at every entity's borders if they overlap with any other hitbox,
+# **type**: to speed up collision checks against different groups of entities, you can define the type of an Entity. Every entity can have many types. In our example, the Player has type "PLAYER" and the Wall has the (builtin) basic type "SOLID".
 
-With this two basic concepts you can do anything you want.. using collision check method, for example before player update his/her position, it's possibile to check if collide with other entities with type "SOLID":
+With these two basic concepts you can do anything you want.. using the collision check method for example before the player updates his/her position, it's possibile to check and avoid a collision with other entities with type "SOLID":
 
 {{{
 public class Player extends Entity {
@@ -69,7 +70,7 @@ public class Player extends Entity {
 		setGraphic(img);
 
 		// define basic collision info
-		// hitbox is a rectangle around entity, in this case is exactly like
+		// hitbox is a rectangle around entity, in this case it is exactly the size of the
 		// player image
 		setHitBox(0, 0, img.getWidth(), img.getHeight());
 		// declare type of this entity
@@ -83,7 +84,7 @@ public class Player extends Entity {
 
 		// check if a key is down
 		if (check("RIGHT")) {
-			// do anything you like, for example:
+			// do anything you like, for example: only move right if we don't collide with some SOLID entity
 			if (collide(SOLID, x + 10, y)==null) {
 				x = x + 10;
 			}
@@ -93,9 +94,9 @@ public class Player extends Entity {
 }
 }}}
 
-In update method, before Player moves (after hit right arrow by human player), it's possible to check if Player collide with other Entity of type SOLID (in our example, a WALL). If is not this case, Player can move!
+In the **update** method, before the Player moves (after hitting right arrow on your keyboard), it's possible to check if the Player collides with another Entity of type SOLID (in our example, a WALL). If this is not the case the Player can move!
 
-You have an utility method ("callback") to handle collision from Wall point of view:
+You can also have an utility method ("callback") to handle collisions from the Wall point of view:
 
 {{{
 public class Wall extends Entity {
@@ -103,12 +104,12 @@ public class Wall extends Entity {
 	public Wall(float x, float y) {
 		super(x, y);
 		
-		// load Image from disk and associate it as player image
+		// load Image from disk and associate it as wall image
 		Image img = ResourceManager.getImage("wall");
 		setGraphic(img);
 		
 		// define basic collision info
-		// hitbox is a rectangle around entity, in this case is exactly like player image
+		// hitbox is a rectangle around entity, in this case it is exactly the size of the wall image
 		setHitBox(0, 0, img.getWidth(), img.getHeight());
 		// declare type of this entity
 		addType(SOLID);		
@@ -116,12 +117,12 @@ public class Wall extends Entity {
 
 	@Override
 	public void collisionResponse(Entity other) {
-		// called when collide with another entity
+		// called when colliding with another entity
 	}
 	
 }
 }}}
 
-When Player collide with a Wall, wall can perform some code overriding collisionReponse method from Entity base class!
+When the Player collides with a Wall, the wall can perform some code by overriding the **collisionReponse** method from the base Entity class. For example the wall could break down after 20 hits - assuming your player is a tough guy like the Hulk...
 
-Now you are ready for [[Animate sprite]] tutorial!
+Now you are ready for the [[Animate sprite]] tutorial!
