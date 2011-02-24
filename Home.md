@@ -32,4 +32,4 @@ Authors are Alberto "Gornova" Martinelli, [[http://randomtower.blogspot.com]] an
 5. [[Basic collision]]
 6. [[Animate sprite]]
 7. [[Tweens]]
-8. Rotate and scale
+8. [[Rotate and scale]]
