@@ -1,0 +1,69 @@
+Attention: you must complete all basic tutorial before try this one!
+
+What is a platformer? You must imagine Mario Bros games, Sonic or just a random games where there is someone jumping around from platform to platform.
+MarteEngine can offer you a basic class with basics physics calculation (motion, gravity and friction), most of the times, it's a good start point for this kind of game, but handle just math, not how a platformer entity should work.
+So MarteEngine provide PlatformerEntity an entity that extends PhysicsEntity and put some logic on top of it, in particular jump and movements.
+
+We use this basic PlatformerEntity in this example let you to extend it in your game or copy logic into it:
+
+{{{
+public class PlatformerGameWorld extends World {
+
+	public PlatformerGameWorld(int id) {
+		super(id);
+	}
+
+	@Override
+	public void init(GameContainer container, StateBasedGame game)
+			throws SlickException {
+
+		super.init(container, game);
+		// create player & camera
+		PlatformerEntity player = new PlatformerEntity(80, 100, "player");
+		add(player);
+
+		// add some blocks to level, I will just create and add to the world
+		Image block = ResourceManager.getImage("block");
+		// bottom
+		for (int i = 0; i < 18; i++) {
+			add(new Solid(20+i*32, 400, 32, 32, 10,block ));
+		}
+		// left platform
+		for (int i = 0; i < 5; i++) {
+			add(new Solid(120+i*32, 304, 32, 32, 10, block));
+		}
+		// right platform
+		for (int i = 0; i < 5; i++) {
+			add(new Solid(320+i*32, 304, 32, 32, 10,block));
+		}
+		// top platform
+		for (int i = 0; i < 6; i++) {
+			add(new Solid(200+i*32, 200, 32, 32, 10, block));
+		}
+		// left wall
+		for (int i = 1; i < 13; i++) {
+			add(new Solid(20, 400-i*32, 32, 32,10, block));
+		}
+		// right wall
+		for (int i = 1; i < 13; i++) {
+			add(new Solid(564, 400-i*32, 32, 32,10, block));
+		}
+		// add a background image, from http://thetutorials.wordpress.com/2008/11/26/ps-cute-cartoon-clouds-the-simple-way/
+		add(new Background(0, 0));
+	}
+	
+	@Override
+	public void render(GameContainer container, StateBasedGame game, Graphics g)
+			throws SlickException {
+		super.render(container, game, g);
+		
+		// render gui
+		g.drawString("Press WASD or ARROWS to move, X or UP to Jump", 65, 5);
+		
+	}	
+
+}
+
+}}}
+
+
