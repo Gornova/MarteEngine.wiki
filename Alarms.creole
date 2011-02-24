@@ -30,3 +30,4 @@ public class AlarmEntity extends Entity {
 
 It's possible to see that to create a new Alarm we define few properties and add to Entity itself, because MarteEngine take care to update internal logic of alarms and call alarmTriggered method when alarms is triggered, so you can override this method and catch particular alarm triggered.
 
+Now using alarm you can [[Rotate and scale]] your entities!
