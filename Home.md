@@ -23,7 +23,7 @@ Authors are Alberto "Gornova" Martinelli, [[http://randomtower.blogspot.com]] an
 - **based on proven libraries**: [[Slick|http://slick.cokeandcode.com/]] and [[Lwjgl|http://www.lwjgl.org/]]
 
 
-##**Tutorials**
+##**Basic tutorials**
 
 1. [[Setting up your Enviroment]]
 2. [[Hello World]]
@@ -34,3 +34,7 @@ Authors are Alberto "Gornova" Martinelli, [[http://randomtower.blogspot.com]] an
 7. [[Tweens]]
 8. [[Alarms]]
 9. [[Rotate and scale]]
+
+##**Complete game tutorials**
+
+1. [[Platformer]]
