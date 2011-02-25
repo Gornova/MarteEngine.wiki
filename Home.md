@@ -26,7 +26,7 @@ Authors are Alberto "Gornova" Martinelli, [[http://randomtower.blogspot.com]] an
 **Download library only**
 In order to run MarteEngine you need following dependencies: slick, lwjgl.
 
-- [[MarteEngine 0.2|http://jpacman.googlecode.com/files/marteEngine.jar]]
+- [[MarteEngine 0.2 jar |http://jpacman.googlecode.com/files/marteEngine.jar]] or [[MarteEngine 0.2 project|https://github.com/Gornova/MarteEngine/archives/MarteEngine_0_2]]
 
 
 ##**Basic tutorials**
