@@ -1,12 +1,12 @@
-After [[Basic Collision]] tutorial, it's time to animate some sprite on screen! No more boring and static image!
+After finishing the [[Basic Collision]] tutorial it's time to animate some sprite on screen! No more boring and static images but some animated action!
 
 **Animation**
 
-If  you are interested in making games you already know basic about animation: change different image so fast that human eye recognize it as a fluent movements.
-You can do it in 3 simple point:
+If  you are interested in making games you might already know some basics about animation: most of the times you change between different images so fast that the human eye recognizes it as a fluent movement.
+You can do it in 3 simple steps:
 
-# load spritesheet: sprite sheet contains various image (for example hero moving right),
-# setup different animations: let MarteEngine knows about different frame of an animation
+# load spritesheet: the sprite sheet contains various images (for example the hero moving right),
+# setup different animations: let MarteEngine know about the differents frame and their duration of an animation
 # update animation: update animation according to your game logic
 
 {{{
@@ -27,7 +27,7 @@ public class Player extends Entity {
 
 	}
 
-	public void setupAnimations(SpriteSheet playerSheet) {
+	private void setupAnimations(SpriteSheet playerSheet) {
 		setGraphic(playerSheet);
 		duration = 150;
 		addAnimation("STAND_DOWN", false, 0, 0);
@@ -56,8 +56,8 @@ public class Player extends Entity {
 }
 }}}
 
-First this example load spritesheet using ResourceManager!
-As you can see there is a private method (make just for easy of explanation) "setupAnimations". This method setup different animations according to animation logic.
-Last step is when player press right arrow, update current animation to WALK_RIGHT ones.. next render of this Entity, super.render is called and this cause animation to be updated, following duration you have setup in "setupAnimations".
+First this example loads the spritesheet using Marte's ResourceManager.
+As you can see there is a private method (we just added that method to simplify explanation) **setupAnimations**. This method creates different animations according to the animation logic.
+Last step is when the player presses the right arrow key, where we set the current animation to the one named WALK_RIGHT. On the next render phase of this Entity, super.render is called and this causes our animation to be updated, using the duration value you setup in **setupAnimations**.
 
-You can see a better example into MoveAvatarTest.java
+You can see a better and more complex example in the test directory of Marte in the class MoveAvatarTest.java.
