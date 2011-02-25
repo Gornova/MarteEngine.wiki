@@ -3,7 +3,7 @@ After finishing the [[Basic Collision]] tutorial it's time to animate some sprit
 **Animation**
 
 If  you are interested in making games you might already know some basics about animation: most of the times you change between different images so fast that the human eye recognizes it as a fluent movement.
-You can do it in 3 simple steps:
+You can do it with Marte in 3 simple steps:
 
 # load spritesheet: the sprite sheet contains various images (for example the hero moving right),
 # setup different animations: let MarteEngine know about the differents frame and their duration of an animation
