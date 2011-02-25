@@ -61,3 +61,5 @@ As you can see there is a private method (we just added that method to simplify 
 Last step is when the player presses the right arrow key, where we set the current animation to the one named WALK_RIGHT. On the next render phase of this Entity, super.render is called and this causes our animation to be updated, using the duration value you setup in **setupAnimations**.
 
 You can see a better and more complex example in the test directory of Marte in the class MoveAvatarTest.java.
+
+After finishing this tutorial you could proceed and learn more about [[Tweens]].
