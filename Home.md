@@ -41,6 +41,10 @@ In order to run MarteEngine you need following dependencies: slick, lwjgl.
 8. [[Alarms]]
 9. [[Rotate and scale]]
 
+##**Video Tutorial**
+Shooter video tutorial from beginning to end from crazyandcoding, using Slick and MarteEngine 0.2 here:
+http://www.crazyandcoding.com/java-2d-game-development-space-shooter-series/
+
 ##**Complete game tutorials**
 
 1. [[Platformer]]
