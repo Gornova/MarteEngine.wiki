@@ -6,6 +6,9 @@ Major inspiration comes from ([[Flashpunk|http://flashpunk.net]]) and ([[Slick f
 
 Authors are Alberto "Gornova" Martinelli, [[http://randomtower.blogspot.com]] and Thomas "Tommy" Haaks, [[http://www.rightanglegames.com]]
 
+MarteEngine run on top of Slick Build #229 and LWJGL Version: 2.6
+
+
 ##**Features**
 - **entity based framework**: everything in your game is an Entity, many things are already coded, no reinventing the wheel anymore!
   - basic physics
