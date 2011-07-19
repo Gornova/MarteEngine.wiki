@@ -87,6 +87,14 @@ You can override the **init** method of World to load one or more entities into 
 	}
 }}}
 
+Note: you can always remove one entity using this piece of code:
+
+{{{
+		ME.world.remove(entity);
+}}}
+
+This because MarteEngine store reference to current world as static variable on ME class and so you can use all world methods anywhere!
+
 **Render and update**
 
 Another key point to understand is that both Entity and World could update game logic and render something on screen.
@@ -208,3 +216,7 @@ Syntax is (hopefully) clear! In resource.xml you define an image with key "playe
 In the test package you can find some examples how to use this concept to make great games!
 
 You should now continue with the [[Keyboard and Mouse Input]] tutorial!
+
+
+***
+MarteEngine version 0.2
