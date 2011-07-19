@@ -126,3 +126,6 @@ public class Wall extends Entity {
 When the Player collides with a Wall, the wall can perform some code by overriding the **collisionReponse** method from the base Entity class. For example the wall could break down after 20 hits - assuming your player is a tough guy like the Hulk...
 
 Now you are ready for the [[Animate sprite]] tutorial!
+
+***
+MarteEngine version 0.2
