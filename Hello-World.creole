@@ -82,3 +82,7 @@ You can see that our HelloWorld class extends World (we call states of your game
 To see the example running, just run Main class!
 
 If you feel comfortable with the code you can continue with the [[Entity and World]] tutorial!
+
+
+***
+MarteEngine version 0.2
