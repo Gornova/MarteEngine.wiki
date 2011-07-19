@@ -63,3 +63,6 @@ Last step is when the player presses the right arrow key, where we set the curre
 You can see a better and more complex example in the test directory of Marte in the class MoveAvatarTest.java.
 
 After finishing this tutorial you could proceed and learn more about [[Tweens]].
+
+***
+MarteEngine version 0.2
