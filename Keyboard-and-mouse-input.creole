@@ -110,5 +110,6 @@ public class Player extends Entity {
 
 Now you are ready to follow the [[Basic collision]] tutorial !
 
+
 ***
 MarteEngine version 0.2
