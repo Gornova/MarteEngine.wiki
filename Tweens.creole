@@ -41,3 +41,8 @@ All this code now seems to be a little familiar, right? What is new are:
 2) Tween: in this example we declare a basic type of with linear motion from current position of entity (x,y) to (400,400) using an ease function, in this case, BOUNCE_IN. Easing function provide calculation to simulate a bouncing entity
 
 Try code by yourself! It's easy and fun!
+
+
+
+----
+MarteEngine version 0.2
