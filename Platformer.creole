@@ -73,3 +73,6 @@ Surprise! Code listed is not Entity logic, but World. Why this choice?
 
 Because PlatformerEntity handle basic stuff: physics and player input, but more important, if there isn't into world to collide into, gravity move down PlatformerEntity. So we listed code of a world where we add Player as PlatformerEntity and more important blocks to build a world around it.
 You can run this example and see how it works: player can move his sprite and fall from some platforms, hit walls and jump around, not bad, right?
+
+----
+MarteEngine version 0.2
