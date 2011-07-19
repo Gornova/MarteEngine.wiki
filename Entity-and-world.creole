@@ -218,5 +218,5 @@ In the test package you can find some examples how to use this concept to make g
 You should now continue with the [[Keyboard and Mouse Input]] tutorial!
 
 
-***
+----
 MarteEngine version 0.2
