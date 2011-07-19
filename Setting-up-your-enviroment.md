@@ -33,3 +33,7 @@ MarteEngine is developed with [[Eclipse|http://eclipse.org]] (Helios version) bu
 7. right click->Properties from Eclipse on lwjgl, select Native Library: use Workspace location and select lib/native
 
 Now your system is ready to develop games with MarteEngine and you can continue with the [[Hello World tutorial|https://github.com/Gornova/MarteEngine/wiki/Hello-World]].
+
+
+***
+MarteEngine version 0.2
