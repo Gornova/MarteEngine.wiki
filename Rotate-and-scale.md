@@ -2,7 +2,7 @@
 
 **Rotate**
 
-Rotate an entity is just a matter to change is angle so MarteEngine can rotate Image or Animation associated to Entity. We do this defining an alarm on entity, to change angle of Entity:
+Rotate an entity is just a matter of change in angle so MarteEngine can rotate Image or Animation associated to Entity. We do this defining an alarm on entity, to change angle of Entity:
 
 {{{
 public class RotateEntity extends Entity {
