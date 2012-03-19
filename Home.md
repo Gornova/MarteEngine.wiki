@@ -4,7 +4,9 @@ MarteEngine (**ME**) is a Java videogame engine with it's focus on a simple, cle
 
 Major inspiration comes from ([[Flashpunk|http://flashpunk.net]]) and ([[Slick forum|http://slick.javaunlimited.net/]]).
 
-Authors are Alberto "Gornova" Martinelli, [[http://randomtower.blogspot.com]] and Thomas "Tommy" Haaks, [[http://www.rightanglegames.com]]
+Authors are Alberto "Gornova" Martinelli, [[http://randomtower.blogspot.com]] and Thomas "Tommy" Haaks, [[http://www.rightanglegames.com]] and Stefan "Stef569" (in order of appareance!).
+
+Current main contributor of Marte Engine is Stef569: THANKS!
 
 MarteEngine run on top of Slick Build #229 and LWJGL Version: 2.6
 
