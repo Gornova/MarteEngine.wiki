@@ -20,7 +20,7 @@ public class Player extends Entity {
 		setGraphic(img);
 		
 		// define a command to handle input
-		define("RIGHT", Input.KEY_RIGHT);
+		bindToKey("RIGHT", Input.KEY_RIGHT);
 	}
 	
 }
@@ -44,7 +44,7 @@ public class Player extends Entity {
 		setGraphic(img);
 		
 		// define a command to handle input
-		define("RIGHT", Input.KEY_RIGHT);
+		bindToKey("RIGHT", Input.KEY_RIGHT);
 	}
 	
 	@Override
@@ -86,7 +86,7 @@ public class Player extends Entity {
 		setGraphic(img);
 		
 		// define a command to handle input
-		define("ATTACK", Input.MOUSE_LEFT_BUTTON);
+		bindToMouse("ATTACK", Input.MOUSE_LEFT_BUTTON);
 	}
 	
 	@Override
