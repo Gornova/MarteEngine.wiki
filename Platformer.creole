@@ -1,4 +1,4 @@
-Attention: you must complete all basic tutorial before try this one!
+Attention: you must complete all basic tutorials before starting this one!
 
 What is a platformer? You must imagine Mario Bros games, Sonic or just a random games where there is someone jumping around from platform to platform.
 
@@ -21,35 +21,33 @@ public class PlatformerGameWorld extends World {
 			throws SlickException {
 
 		super.init(container, game);
-		// create player & camera
 		PlatformerEntity player = new PlatformerEntity(80, 100, "player");
 		add(player);
 
-		// add some blocks to level, I will just create and add to the world
-		Image block = ResourceManager.getImage("block");
+		// add some blocks to the level
 		// bottom
 		for (int i = 0; i < 18; i++) {
-			add(new Solid(20+i*32, 400, 32, 32, 10,block ));
+			add(new Block(20+i*32, 400, 32, 32, 10));
 		}
 		// left platform
 		for (int i = 0; i < 5; i++) {
-			add(new Solid(120+i*32, 304, 32, 32, 10, block));
+			add(new Block(120+i*32, 304, 32, 32, 10));
 		}
 		// right platform
 		for (int i = 0; i < 5; i++) {
-			add(new Solid(320+i*32, 304, 32, 32, 10,block));
+			add(new Block(320+i*32, 304, 32, 32, 10));
 		}
 		// top platform
 		for (int i = 0; i < 6; i++) {
-			add(new Solid(200+i*32, 200, 32, 32, 10, block));
+			add(new Block(200+i*32, 200, 32, 32, 10));
 		}
 		// left wall
 		for (int i = 1; i < 13; i++) {
-			add(new Solid(20, 400-i*32, 32, 32,10, block));
+			add(new Block(20, 400-i*32, 32, 32,10));
 		}
 		// right wall
 		for (int i = 1; i < 13; i++) {
-			add(new Solid(564, 400-i*32, 32, 32,10, block));
+			add(new Block(564, 400-i*32, 32, 32,10));
 		}
 		// add a background image, from http://thetutorials.wordpress.com/2008/11/26/ps-cute-cartoon-clouds-the-simple-way/
 		add(new Background(0, 0));
