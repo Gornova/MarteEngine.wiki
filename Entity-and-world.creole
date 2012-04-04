@@ -83,7 +83,7 @@ You can override the **init** method of World to load one or more entities into 
 		super.init(container, game);
 		
 		Player player = new Player(100,100);
-		add(player);
+		add(player,World.GAME);
 	}
 }}}
 
