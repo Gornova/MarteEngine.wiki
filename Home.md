@@ -10,6 +10,8 @@ Current main contributor of Marte Engine is Stef569: THANKS!
 
 MarteEngine run on top of Slick Build #229 and LWJGL Version: 2.6
 
+##**IMPORTANT**
+Last stable MarteEngine version is 0.2, now is in developing 0.3
 
 ##**Features**
 - **entity based framework**: everything in your game is an Entity, many things are already coded, no reinventing the wheel anymore!
