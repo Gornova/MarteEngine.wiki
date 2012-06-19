@@ -9,7 +9,7 @@ You can do it with Marte in 3 simple steps:
 # setup different animations: let MarteEngine know about the differents frame and their duration of an animation
 # update animation: update animation according to your game logic
 
-{{{
+```java
 public class Player extends Entity {
 
 	/**
@@ -54,7 +54,7 @@ public class Player extends Entity {
 	}
 
 }
-}}}
+```
 
 First this example loads the spritesheet using Marte's ResourceManager.
 As you can see there is a private method (we just added that method to simplify explanation) **setupAnimations**. This method creates different animations according to the animation logic.
