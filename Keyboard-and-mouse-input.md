@@ -6,7 +6,7 @@ For every type of videogame you can create, the player can interact with it usin
 
 In the last tutorial you learned how to place your player on the screen, but how to move it? MarteEngine let you work your way but offers some utility methods to simplify it:
 
-{{{
+```java
 public class Player extends Entity {
 
 	/**
@@ -24,13 +24,13 @@ public class Player extends Entity {
 	}
 	
 }
-}}}
+```
 
 As you can see it is very easy: just write a command name (for example here "**RIGHT**") and associate it with a key on your keyboard. Thanks to the Slick library you can access every key on your keyboard (for example here **Input.KEY_RIGHT**).
 
 However, defining a command is not enough: what you need is to deal with it when the player presses a key. You can do it in the overridden **update** method of your Player Entity:
 
-{{{
+```java
 public class Player extends Entity {
 
 	/**
@@ -59,7 +59,7 @@ public class Player extends Entity {
 		}
 	}
 }
-}}}
+```
 
 In the code above you can see how simple it is to check if a command **you** named was triggered: you don't need to worry anymore about what key was pressed, the focus is on action. Even better, using commands allows you to map several different keys on the same command!
 
@@ -72,7 +72,7 @@ Obviously you can define any command you like and handle it the way you prefer!
 
 Mouse input follows the same concepts already explained: define a command (click with left mouse button) and action!
 
-{{{
+```java
 public class Player extends Entity {
 
 	/**
@@ -106,7 +106,7 @@ public class Player extends Entity {
 	}
 	
 }
-}}}
+```
 
 Now you are ready to follow the [[Basic collision]] tutorial !
 
