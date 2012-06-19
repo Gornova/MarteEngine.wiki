@@ -4,7 +4,7 @@ You have some basic stuff on screen, you can move your player image.. but what's
 
 Let's start by creating two Entities: Player and Wall
 
-{{{
+```java
 public class Player extends Entity {
 
 	/**
@@ -25,9 +25,9 @@ public class Player extends Entity {
 	}
 	
 }
-}}}
+```
 
-{{{
+```java
 public class Wall extends Entity {
 
 	public Wall(float x, float y) {
@@ -44,7 +44,7 @@ public class Wall extends Entity {
 		addType(SOLID);		
 	}
 }
-}}}
+```
 
 What do the lines of code we added?
 For every entity you want to react on collisions, you need to declare two things:
@@ -54,7 +54,7 @@ For every entity you want to react on collisions, you need to declare two things
 
 With these two basic concepts you can do anything you want.. using the collision check method for example before the player updates his/her position, it's possibile to check and avoid a collision with other entities with type "SOLID":
 
-{{{
+```java
 public class Player extends Entity {
 
 	/**
@@ -92,13 +92,13 @@ public class Player extends Entity {
 	}
 
 }
-}}}
+```
 
 In the **update** method, before the Player moves (after hitting right arrow on your keyboard), it's possible to check if the Player collides with another Entity of type SOLID (in our example, a WALL). If this is not the case the Player can move!
 
 You can also have an utility method ("callback") to handle collisions from the Wall point of view:
 
-{{{
+```java
 public class Wall extends Entity {
 
 	public Wall(float x, float y) {
@@ -121,7 +121,7 @@ public class Wall extends Entity {
 	}
 	
 }
-}}}
+```
 
 When the Player collides with a Wall, the wall can perform some code by overriding the **collisionReponse** method from the base Entity class. For example the wall could break down after 20 hits - assuming your player is a tough guy like the Hulk...
 
