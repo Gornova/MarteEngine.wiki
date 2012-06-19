@@ -8,8 +8,8 @@ In our case the Main class is the one that launches the application. Imagine tha
 
 Now what you need is a central class that initiates all of those worlds and starts the work!
 
-{{{
 
+```java
 import org.newdawn.slick.AppGameContainer;
 import org.newdawn.slick.GameContainer;
 import org.newdawn.slick.SlickException;
@@ -43,7 +43,7 @@ public class HelloWorldTest extends StateBasedGame {
 	}
 
 }
-}}}
+```
 
 You can notice the main method that Java calls when the game will start and another overriden method: **initStatesList**. In this particular method MarteEngine will initialize all states/worlds of your game. In our simple test case there is only one state HelloWorld.
 
@@ -51,7 +51,7 @@ You can notice the main method that Java calls when the game will start and anot
 
 You can see HelloWorld source code here:
 
-{{{
+```java
 package test;
 
 import org.newdawn.slick.GameContainer;
@@ -75,7 +75,7 @@ public class HelloWorld extends World {
 	}
 
 }
-}}}
+```
 
 You can see that our HelloWorld class extends World (we call states of your game World because that's basically what they are!) and another overriden method, **render**. Using render MarteEngine draws something on screen, in our case, the string Hello World at position x=300 and y=200.
 
