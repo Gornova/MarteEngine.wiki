@@ -7,15 +7,15 @@ An Entity is everything in your game: the hero controlled by the player, some fl
 
 Entity class can (and should) be extended following the basic Java approach:
 
-{{{
+```java
 public class Player extends Entity {
 
 }
-}}}
+```
 
 If you create a new Java class and make it extend Entity, you have do to only one thing: define a constructor for it:
 
-{{{
+```java
 public class Player extends Entity {
 
 	/**
@@ -27,13 +27,13 @@ public class Player extends Entity {
 		// TODO Auto-generated constructor stub
 	}
 }
-}}}
+```
 
 You can always define a different kind of constructor with additional parameters: MarteEngine doesn't force you, it just helps you!
 
 Another example is to associate an Image to your player Entity so you can see something on screen at the desired coordinates:
 
-{{{
+```java
 public class Player extends Entity {
 
 	/**
@@ -47,7 +47,7 @@ public class Player extends Entity {
 	}
 	
 }
-}}}
+```
 
 Done! Your player image should automatically be rendered on the given coordinates without any complicated coding involved!
 
@@ -59,7 +59,7 @@ World is a container for entities: imagine it as a level of a videogame. The gam
 
 Again, creating a World is simple. Just extend MarteEngine's World class and build a basic constructor
 
-{{{
+```java
 public class Level extends World {
 
 	/**
@@ -72,11 +72,11 @@ public class Level extends World {
 	}
 
 }
-}}}
+```
 
 You can override the **init** method of World to load one or more entities into your World:
 
-{{{
+```java
 	@Override
 	public void init(GameContainer container, StateBasedGame game)
 			throws SlickException {
@@ -85,13 +85,13 @@ You can override the **init** method of World to load one or more entities into 
 		Player player = new Player(100,100);
 		add(player,World.GAME);
 	}
-}}}
+```
 
 Note: you can always remove one entity using this piece of code:
 
-{{{
+```java
 		ME.world.remove(entity);
-}}}
+```
 
 This because MarteEngine store reference to current world as static variable on ME class and so you can use all world methods anywhere!
 
@@ -100,7 +100,7 @@ This because MarteEngine store reference to current world as static variable on 
 Another key point to understand is that both Entity and World could update game logic and render something on screen.
 To do this, all of your classes that extend Entity or World can override two methods: **render** and **update**:
 
-{{{
+```java
 public class Player extends Entity {
 
 	/**
@@ -126,9 +126,9 @@ public class Player extends Entity {
 	}
 	
 }
-}}}
+```
 
-{{{
+```java
 public class Level extends World {
 
 	/**
@@ -162,7 +162,7 @@ public class Level extends World {
 	}
 	
 }
-}}}
+```
 
 What does that mean in detail? Basically it means that you can render entities in any way **YOU ** like (or again, let MarteEngine help you) or update game logic for particular entities (like player controlled one) in **YOUR** way!
 Feel free to experiment and read MarteEngine code to understand how MarteEngine can help you!
@@ -171,7 +171,7 @@ Feel free to experiment and read MarteEngine code to understand how MarteEngine 
 
 ResourceManager is an utility class: you can use it or not: it just stores references to all of our media files (spritesheets, images, sounds, font, constants) in a resource.xml file. You can write it outside of your Java classes to configure your game the way you want! In your classes, you can use your media files by just referencing them using costants! For example let's write our Player class again using the ResourceManager to load the image:
 
-{{{
+```java
 public class Player extends Entity {
 
 	/**
@@ -184,18 +184,18 @@ public class Player extends Entity {
 		Image img = ResourceManager.getImage("player");
 		setGraphic(img);
 	}
-}}}
+```
 
 Simple enough or not?
 You must initialize ResourceManager when your game starts using:
 
-{{{
+```java
 ResourceManager.loadResources("data/resources.xml");
-}}}
+```
 
 And your resource.xml look like:
 
-{{{
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <resources>
 	<!-- basedir -->
@@ -207,7 +207,7 @@ And your resource.xml look like:
 	<!-- sheets -->
 	<!-- fonts -->
 </resources>
-}}}
+```
 
 Syntax is (hopefully) clear! In resource.xml you define an image with key "player" where image is "player.png", so you can reference it later in your game using the "player" keyword.
 
