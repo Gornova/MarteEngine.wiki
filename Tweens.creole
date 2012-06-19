@@ -8,7 +8,7 @@ MarteEngine provide developer with few class (and ability to extend this mechani
 **An Example**
 To run this example, just create a World and add this EntityWithTween:
 
-{{{
+```java
 public class EntityWithTween extends Entity {
 
 	private Tweener tweener;
@@ -34,7 +34,7 @@ public class EntityWithTween extends Entity {
 		setPosition(tweener.apply(this));
 	}
 }
-}}}
+```
 
 All this code now seems to be a little familiar, right? What is new are:
 1) Tweener class: don't panic! It's just a container for all your tweens. Yes, you can choose to add different tweens to your Entity and then Tweener handle all of them, in sequence!
