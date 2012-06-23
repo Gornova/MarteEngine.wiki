@@ -1,7 +1,10 @@
 Attention: you must complete all basic tutorial before starting this one!
 
+**Intro**
+
 What is a platformer? You must imagine Mario Bros games, Sonic or just a random games where there is someone jumping around from platform to platform.
 
+**MarteEngine and platformers**
 
 MarteEngine can offer you a basic class with basics physics calculation (motion, gravity and friction), most of the times, it's a good start point for this kind of game, but handle just math, not how a platformer entity should work.
 So MarteEngine provide PlatformerEntity an entity that extends PhysicsEntity and put some logic on top of it, in particular jump and movements.
@@ -67,7 +70,18 @@ public class PlatformerGameWorld extends World {
 Surprise! Code listed is not Entity logic, but World. Why this choice?
 
 Because PlatformerEntity handle basic stuff: physics and player input, but more important, if there isn't into world to collide into, gravity move down PlatformerEntity. So we listed code of a world where we add Player as PlatformerEntity and more important blocks to build a world around it.
+
 You can run this example and see how it works: player can move his sprite and fall from some platforms, hit walls and jump around, not bad, right?
+
+You can [play online using this link too](http://jpacman.googlecode.com/files/PlatformerTest.jnlp).
+
+**References**
+
+Following games are platformer made with MarteEngine:
+
+1. [Starcleaner](http://www.rightanglegames.com/starcleaner/index.html)
+2. [Fuzzy](http://randomtower.blogspot.it/2011/09/fuzzy-is-out.html)
+2. [Back to the past](http://www.rightanglegames.com/backtothepast/index.html)
 
 ----
 MarteEngine version 0.2
