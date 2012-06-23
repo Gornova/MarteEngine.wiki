@@ -1,4 +1,4 @@
-Attention: you must complete all before starting this one!
+Attention: you must complete all basic tutorial before starting this one!
 
 What is a platformer? You must imagine Mario Bros games, Sonic or just a random games where there is someone jumping around from platform to platform.
 
@@ -9,8 +9,7 @@ So MarteEngine provide PlatformerEntity an entity that extends PhysicsEntity and
 
 We use this basic PlatformerEntity in this example let you to extend it in your game or copy logic into it:
 
-`
-
+```java
 public class PlatformerGameWorld extends World {
 
 	public PlatformerGameWorld(int id) {
@@ -63,7 +62,7 @@ public class PlatformerGameWorld extends World {
 		g.drawString("Press WASD or ARROWS to move, X or UP to Jump", 65, 5);
 	}	
 }
-`
+```
 
 Surprise! Code listed is not Entity logic, but World. Why this choice?
 
