@@ -47,7 +47,7 @@ public class HelloWorldTest extends StateBasedGame {
 
 You can notice the main method that Java calls when the game will start and another overriden method: **initStatesList**. In this particular method MarteEngine will initialize all states/worlds of your game. In our simple test case there is only one state HelloWorld.
 
-** Hello World **
+**Hello World**
 
 You can see HelloWorld source code here:
 
