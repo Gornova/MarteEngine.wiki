@@ -51,7 +51,7 @@ In order to run MarteEngine you need following dependencies: slick, lwjgl.
 ##**Complete game tutorials**
 
 1. [[Platformer]]
-
+2. [[MarteEngine roguelike Tutorials]]
 
 ***
 MarteEngine version 0.2
