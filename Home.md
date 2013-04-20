@@ -48,7 +48,7 @@ In order to run MarteEngine you need following dependencies: slick, lwjgl.
 8. [[Alarms]]
 9. [[Rotate and scale]]
 
-##**Complete game tutorials**a
+##**Complete game tutorials**
 
 1. [[Platformer]]
 2. [[MarteEngine roguelike Tutorials]]
