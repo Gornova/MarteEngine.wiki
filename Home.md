@@ -11,7 +11,7 @@ Current main contributor of Marte Engine is Stef569: THANKS!
 MarteEngine run on top of Slick Build #229 and LWJGL Version: 2.6
 
 ##**IMPORTANT**
-Last stable MarteEngine version is 0.2, now is in developing 0.3
+Last stable MarteEngine version is 0.3
 
 ##**Features**
 - **entity based framework**: everything in your game is an Entity, many things are already coded, no reinventing the wheel anymore!
@@ -33,7 +33,7 @@ Last stable MarteEngine version is 0.2, now is in developing 0.3
 **Download library only**
 In order to run MarteEngine you need following dependencies: slick, lwjgl.
 
-- [[MarteEngine 0.2 jar |http://jpacman.googlecode.com/files/marteEngine.jar]] or [[MarteEngine 0.2 project|https://github.com/Gornova/MarteEngine/archives/MarteEngine_0_2]]
+- [[MarteEngine 0.3 jar |http://gornova.github.io/MarteEngine/0.3/release/MarteEngine-3.0.0.jar]] or [[MarteEngine 0.3 project|https://github.com/Gornova/MarteEngine/releases/tag/MarteEngine_0_3]]
 
 
 ##**Basic tutorials**
@@ -54,4 +54,4 @@ In order to run MarteEngine you need following dependencies: slick, lwjgl.
 2. [[MarteEngine roguelike Tutorials]]
 
 ***
-MarteEngine version 0.2
+MarteEngine version 0.3
