@@ -24,7 +24,7 @@ MarteEngine is developed with [[Eclipse|http://eclipse.org]] (Helios version) bu
 
 ### 3.2 Complete way ###
 
-1. download latest version of [[MarteEngine here|http://jpacman.googlecode.com/files/marteEngine.jar]]
+1. download latest version of [[MarteEngine here|http://gornova.github.io/MarteEngine/0.3/release/MarteEngine-3.0.0.jar]]
 2. open Eclipse and create a new Java project and name it Test
 3. create lib directory into Test project and copy MarteEngine jar into the project's lib directory
 4. download [[Slick full distribution|http://slick.cokeandcode.com/]]
@@ -36,4 +36,4 @@ Now your system is ready to develop games with MarteEngine and you can continue 
 
 
 ***
-MarteEngine version 0.2
+MarteEngine version 0.3
