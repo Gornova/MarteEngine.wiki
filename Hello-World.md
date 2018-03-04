@@ -85,4 +85,4 @@ If you feel comfortable with the code you can continue with the [[Entity and Wor
 
 
 ***
-MarteEngine version 0.2
+MarteEngine version 0.3
