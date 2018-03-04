@@ -64,4 +64,4 @@ You can see a better and more complex example in the test directory of Marte in 
 
 After finishing this tutorial you could proceed and learn more about [[Tweens]].
 ----
-MarteEngine version 0.2
+MarteEngine version 0.3
