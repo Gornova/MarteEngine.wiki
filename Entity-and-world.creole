@@ -196,7 +196,8 @@ ResourceManager.loadResources("data/resources.xml");
 And your resource.xml look like:
 
 ```xml
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE resources SYSTEM "http://gornova.github.io/MarteEngine/0.3/resourceManager.dtd">
 <resources>
 	<!-- basedir -->
 	<basedir path="data" />
@@ -219,4 +220,4 @@ You should now continue with the [[Keyboard and Mouse Input]] tutorial!
 
 
 ----
-MarteEngine version 0.2
+MarteEngine version 0.3
