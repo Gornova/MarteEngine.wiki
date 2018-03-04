@@ -13,6 +13,8 @@ MarteEngine run on top of Slick Build #229 and LWJGL Version: 2.6
 ##**IMPORTANT**
 Last stable MarteEngine version is 0.3
 
+Upgrading from 0.2 to 0.3? [[See what has changed over here|http://gornova.github.io/MarteEngine/]]
+
 ##**Features**
 - **entity based framework**: everything in your game is an Entity, many things are already coded, no reinventing the wheel anymore!
   - basic physics
