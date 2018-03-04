@@ -73,11 +73,6 @@ Obviously you can define any command you like and handle it the way you prefer!
 Mouse input follows the same concepts already explained: define a command (click with left mouse button) and action!
 
 ```java
-		// define a command to handle left mouse button input
-		bindToMouse("RIGHT", Input.MOUSE_LEFT_BUTTON);
-```
-
-```java
 public class Player extends Entity {
 
 	/**
