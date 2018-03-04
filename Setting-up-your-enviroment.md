@@ -15,19 +15,12 @@ MarteEngine is developed with [[Eclipse|http://eclipse.org]] (Helios version) bu
 
 ## 3. Setup your first project ##
 
-### 3.1 Fast way ###
-
-1. download [[Marte Engine Template Project|http://jpacman.googlecode.com/files/MarteEngineTemplateProject-0.2.zip]]
-2. unzip it
-3. import/copy into your Eclipse workspace
-4. run test/HelloWorldTest
-
-### 3.2 Complete way ###
+### 3.1 Complete way ###
 
 1. download latest version of [[MarteEngine here|http://gornova.github.io/MarteEngine/0.3/release/MarteEngine-3.0.0.jar]]
 2. open Eclipse and create a new Java project and name it Test
 3. create lib directory into Test project and copy MarteEngine jar into the project's lib directory
-4. download [[Slick full distribution|http://slick.cokeandcode.com/]]
+4. download [[Slick full distribution|https://github.com/nguillaumin/slick2d-maven]]
 5. extract the Slick full distribution to any directory and copy the files slick.jar and lwjgl.jar into your Test project lib directory
 6. copy native files for lwjgl that match your system (windows, linux or mac) and unzip into a lib/native directory of your Test Project
 7. right click->Properties from Eclipse on lwjgl, select Native Library: use Workspace location and select lib/native
